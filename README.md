@@ -7,6 +7,8 @@ Welcome to my GitHub profile.
 
 ## 🚀 My Projects
 
+### [telemetry-platform](https://github.com/surya-mp/telemetry-platform) | <sub><i>Updated: Dec 2026</i></sub>
+
 ### [data-intelligence](https://github.com/surya-mp/data-intelligence) | <sub><i>Updated: Dec 2026</i></sub>
 
 ### [ai-data-pipeline-builder](https://github.com/surya-mp/ai-data-pipeline-builder) | <sub><i>Updated: Nov 2026</i></sub>
@@ -37,7 +39,7 @@ Welcome to my GitHub profile.
 
 ### [algo-trading](https://github.com/surya-mp/algo-trading) | <sub><i>Updated: Oct 2025</i></sub>
 
-<sub><i>Last automatically updated: 2026-12-27 02:07 UTC</i></sub>
+<sub><i>Last automatically updated: 2026-12-27 12:45 UTC</i></sub>
 
 <!-- PROJECTS:END -->
 
