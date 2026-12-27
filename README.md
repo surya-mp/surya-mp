@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there
 
-<!--
-**surya-mp/surya-mp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- PROJECTS:START -->
+## My Projects
+
+
+<!-- PROJECTS:END -->
+
+---
+
+## Create Your Own Portfolio
+
+Want to showcase all your public GitHub projects? Create a repository named after your GitHub username, copy the files from this project, update `config.yml` with your username, and enable GitHub Actions.
+
+Your portfolio will automatically generate and update!
+
+
+⭐ If you find any of my projects useful, consider giving it a star!

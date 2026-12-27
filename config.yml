@@ -1,0 +1,25 @@
+# GitHub Portfolio Generator Configuration
+
+# GitHub username
+username: "surya-mp"
+
+# Repository filtering
+filters:
+  include_forks: false
+  include_archived: false
+  include_empty: false
+  exclude_repositories:
+    - "surya-mp"
+
+# Repository sorting
+# Options: updated, created, stars, name
+sort_by: updated
+sort_order: descending
+
+# Display preferences
+display:
+  show_last_updated: true
+
+
+# Set to 0 to display all projects
+max_projects: 0
