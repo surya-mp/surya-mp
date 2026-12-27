@@ -1,11 +1,11 @@
-## Hi there
+## Hi there, I'm Surya!!
 
 Welcome to my GitHub profile.
 
 
 <!-- PROJECTS:START -->
 
-## 🚀 My Projects
+## My Projects
 
 ### [telemetry-platform](https://github.com/surya-mp/telemetry-platform) | <sub><i>Updated: Dec 2026</i></sub>
 
@@ -52,4 +52,4 @@ Want to showcase all your public GitHub projects? Create a repository named afte
 Your portfolio will automatically generate and update!
 
 
-⭐ If you find any of my projects useful, consider giving it a star!
+If you find any of my projects useful, consider giving it a star⭐!
