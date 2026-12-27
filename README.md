@@ -5,7 +5,9 @@ Welcome to my GitHub profile.
 
 <!-- PROJECTS:START -->
 
-## My Projects
+## 🚀 My Projects
+
+### [ml-feature-engine](https://github.com/surya-mp/ml-feature-engine) | <sub><i>Updated: Dec 2026</i></sub>
 
 ### [telemetry-platform](https://github.com/surya-mp/telemetry-platform) | <sub><i>Updated: Dec 2026</i></sub>
 
@@ -39,7 +41,7 @@ Welcome to my GitHub profile.
 
 ### [algo-trading](https://github.com/surya-mp/algo-trading) | <sub><i>Updated: Oct 2025</i></sub>
 
-<sub><i>Last automatically updated: 2026-12-27 20:00 UTC</i></sub>
+<sub><i>Last automatically updated: 2026-12-27 22:38 UTC</i></sub>
 
 <!-- PROJECTS:END -->
 
